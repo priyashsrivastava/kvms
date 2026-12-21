@@ -4,7 +4,7 @@
 FILE="temp.txt"
 
 echo "================================"
-echo "     FILE LOOP STARTED"
+echo "       FILE LOOP STARTED"
 echo "================================"
 
 while true; do
