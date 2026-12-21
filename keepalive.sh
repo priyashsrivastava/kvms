@@ -1,11 +1,20 @@
 
 #!/bin/bash
 
-echo "Starting file creation/deletion loop..."
+FILE="temp.txt"
+
+echo "================================"
+echo "     FILE LOOP STARTED"
+echo "================================"
 
 while true; do
-    touch temp.txt
+    touch "$FILE"
+    echo "[+] File created: $FILE"
+
     sleep 1
-    rm -f temp.txt
+
+    rm -f "$FILE"
+    echo "[-] File deleted: $FILE"
+
     sleep 1
 done
